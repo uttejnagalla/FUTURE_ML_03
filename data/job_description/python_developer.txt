@@ -1,0 +1,17 @@
+Python Developer
+
+Required Skills:
+Python
+Machine Learning
+Data Science
+SQL
+Pandas
+NumPy
+Scikit-learn
+Git
+Flask
+REST API
+Data Structures
+Algorithms
+Communication
+Problem Solving

@@ -1,0 +1,175 @@
+Resume,Text,Clean_Text,Skills,Similarity,Matched Skills,Missing Skills,Final Score
+resume1_Rahul_Sharma.pdf,"Rahul Sharma
+Email: sample@example.com
+Education
+B.Tech in Computer Science
+Experience
+2 years Python Developer
+Skills
+Python, Machine Learning, Deep Learning, SQL, Pandas, NumPy, Scikit-learn, Flask, Git, REST
+API, Data Structures, Algorithms
+Projects
+Resume Screening System, Sales Forecasting, Customer Support NLP
+",rahul sharma email education b tech in computer science experience years python developer skills python machine learning deep learning sql pandas numpy scikit learn flask git rest api data structures algorithms projects resume screening system sales forecasting customer support nlp ,"['python', 'sql', 'machine learning', 'deep learning', 'pandas', 'numpy', 'scikit learn', 'git', 'flask', 'data structures', 'algorithms']",0.519129089318462,"['numpy', 'scikit learn', 'machine learning', 'sql', 'data structures', 'algorithms', 'python', 'flask', 'pandas', 'git']",['data science'],0.636117635250196
+resume2_Priya_Reddy.pdf,"Priya Reddy
+Email: sample@example.com
+Education
+B.Tech in Computer Science
+Experience
+Python Developer Intern
+Skills
+Python, SQL, Pandas, NumPy, Scikit-learn, Git, Flask
+Projects
+Student Management System, Movie Recommendation
+",priya reddy email education b tech in computer science experience python developer intern skills python sql pandas numpy scikit learn git flask projects student management system movie recommendation ,"['python', 'sql', 'pandas', 'numpy', 'scikit learn', 'git', 'flask']",0.32840046938589984,"['numpy', 'scikit learn', 'sql', 'pandas', 'python', 'flask', 'git']","['algorithms', 'machine learning', 'data science', 'data structures']",0.42078941947922077
+resume8_Pooja_Sharma.pdf,"Pooja Sharma
+Email: sample@example.com
+Education
+B.Tech in Computer Science
+Experience
+ML Engineer
+Skills
+Python, Machine Learning, Deep Learning, TensorFlow, Keras, Scikit-learn, SQL, Git
+Projects
+Image Classification, Resume Screening, Chatbot
+",pooja sharma email education b tech in computer science experience ml engineer skills python machine learning deep learning tensorflow keras scikit learn sql git projects image classification resume screening chatbot ,"['python', 'sql', 'machine learning', 'deep learning', 'scikit learn', 'tensorflow', 'keras', 'git']",0.23669171689529722,"['scikit learn', 'machine learning', 'sql', 'python', 'git']","['numpy', 'data structures', 'algorithms', 'flask', 'data science', 'pandas']",0.3020478381903444
+resume3_Arjun_Kumar.pdf,"Arjun Kumar
+Email: sample@example.com
+Education
+B.Tech in Computer Science
+Experience
+Fresher
+Skills
+Python, SQL, Pandas, NumPy, Machine Learning
+Projects
+Spam Detection, House Price Prediction
+",arjun kumar email education b tech in computer science experience fresher skills python sql pandas numpy machine learning projects spam detection house price prediction ,"['python', 'sql', 'machine learning', 'pandas', 'numpy']",0.21973655829501032,"['numpy', 'machine learning', 'sql', 'python', 'pandas']","['scikit learn', 'data structures', 'algorithms', 'flask', 'data science', 'git']",0.29017922717014355
+resume5_Anjali_Verma.pdf,"Anjali Verma
+Email: sample@example.com
+Education
+B.Tech in Computer Science
+Experience
+Data Analyst Intern
+Skills
+Python, Excel, Power BI, SQL, Pandas, NumPy
+Projects
+Sales Dashboard, Customer Analytics
+",anjali verma email education b tech in computer science experience data analyst intern skills python excel power bi sql pandas numpy projects sales dashboard customer analytics ,"['python', 'sql', 'pandas', 'numpy']",0.2113025016240858,"['python', 'pandas', 'numpy', 'sql']","['scikit learn', 'machine learning', 'data structures', 'algorithms', 'flask', 'data science', 'git']",0.25700266022776913
+Resume1.pdf,"UTTEJ NAGALLA      
+  
+Mobile No      : +916300537352  
+  
+  
+  
+  
+  
+  
+  
+  
+Email           :uttejnagalla666@gmail.com     
+  
+  
+  
+  
+  
+  
+  
+  
+CAREER OBJECTIVE  
+ 
+I am enthusiastic and eager to leverage my skills and strengths to drive company growth through hard work, 
+continuous learning and creative contributions.   
+EDUCATION  
+ 
+• 
+R.V.R & J.C College of Engineering                                                        Guntur,India  
+Computer Science And Engineering(CSE)                                 2024-2028 CGPA: 
+9.24  
+• Sri Chaitanya Boys Junior College                                          Vijayawada,India  
+Intermediate(MPC)                                                                        2022-2024  
+Percentage :98.2%  
+• Nagarjuna E.M High School                                                     Tiruvuru,India 
+Secondary Education                                                                     
+Percentage :98%                                                                             
+2021-2022 
+TECHNICAL SKILLS                      
+ 
+ 
+ Programming Languages : Java,Python,C ,SQL 
+ Web Technologies:HTML,CSS,JavaScript 
+ Courses: Object Oriented Programming,Data Structures and Algorithms 
+ CERTIFICATIONS 
+  
+ 
+• Artificial Intelligence Fundamentals — Cisco Networking Academy (March 2026) 
+• Web Development Fundamentals — IBM SkillsBuild (March 2026) 
+• Python Essentials 1 — Cisco Networking Academy (Jan 2026) 
+• C++ — Scaler (Oct 2025) 
+• Java – Mastering the Fundamentals — Scaler (Oct 2025) 
+ACCOMPLISHMENTS 
+ 
+• Participated in multiple technical and academic competitions at college  level(2024–2026) 
+• Secured second highest marks in AP-SSC at Tiruvuru Mandal level, Andhra Pradesh 
+• Received several awards for academic excellence at school level 
+` 
+ 
+ 
+ 
+ 
+  
+",uttej nagalla mobile no email career objective i am enthusiastic and eager to leverage my skills and strengths to drive company growth through hard work continuous learning and creative contributions education r v r j c college of engineering guntur india computer science and engineering cse cgpa sri chaitanya boys junior college vijayawada india intermediate mpc percentage nagarjuna e m high school tiruvuru india secondary education percentage technical skills programming languages java python c sql web technologies html css javascript courses object oriented programming data structures and algorithms certifications artificial intelligence fundamentals cisco networking academy march web development fundamentals ibm skillsbuild march python essentials cisco networking academy jan c scaler oct java mastering the fundamentals scaler oct accomplishments participated in multiple technical and academic competitions at college level secured second highest marks in ap ssc at tiruvuru mandal level andhra pradesh received several awards for academic excellence at school level ,"['python', 'java', 'sql', 'html', 'css', 'javascript', 'data structures', 'algorithms']",0.0938711468642072,"['algorithms', 'sql', 'data structures', 'python']","['numpy', 'scikit learn', 'machine learning', 'flask', 'data science', 'pandas', 'git']",0.1748007118958541
+resume9_Rohit_Gupta.pdf,"Rohit Gupta
+Email: sample@example.com
+Education
+B.Tech in Computer Science
+Experience
+Fresher
+Skills
+Python, C, C++, SQL
+Projects
+Calculator, Attendance System
+",rohit gupta email education b tech in computer science experience fresher skills python c c sql projects calculator attendance system ,"['python', 'sql']",0.13181137488282066,"['python', 'sql']","['numpy', 'scikit learn', 'machine learning', 'data structures', 'algorithms', 'flask', 'data science', 'pandas', 'git']",0.146813416963429
+resume6_Kiran_Rao.pdf,"Kiran Rao
+Email: sample@example.com
+Education
+B.Tech in Computer Science
+Experience
+Java Developer
+Skills
+Java, Spring Boot, MySQL, Git, REST API
+Projects
+Bank Management, E-Commerce Backend
+",kiran rao email education b tech in computer science experience java developer skills java spring boot mysql git rest api projects bank management e commerce backend ,"['java', 'sql', 'git', 'mysql']",0.1264732309017752,"['sql', 'git']","['numpy', 'scikit learn', 'machine learning', 'data structures', 'algorithms', 'python', 'flask', 'data science', 'pandas']",0.14307671617669718
+resume4_Sneha_Patel.pdf,"Sneha Patel
+Email: sample@example.com
+Education
+B.Tech in Computer Science
+Experience
+Fresher
+Skills
+Python, Java, HTML, CSS, JavaScript, SQL
+Projects
+Library Management System
+",sneha patel email education b tech in computer science experience fresher skills python java html css javascript sql projects library management system ,"['python', 'java', 'sql', 'html', 'css', 'javascript']",0.11713797834272971,"['python', 'sql']","['numpy', 'scikit learn', 'machine learning', 'data structures', 'algorithms', 'flask', 'data science', 'pandas', 'git']",0.13654203938536533
+resume7_Vikram_Singh.pdf,"Vikram Singh
+Email: sample@example.com
+Education
+B.Tech in Computer Science
+Experience
+Web Developer
+Skills
+HTML, CSS, JavaScript, React, Node.js
+Projects
+Portfolio Website, Online Shopping Website
+",vikram singh email education b tech in computer science experience web developer skills html css javascript react node js projects portfolio website online shopping website ,"['java', 'react', 'html', 'css', 'javascript']",0.05956014399998959,[],"['numpy', 'scikit learn', 'machine learning', 'sql', 'data structures', 'algorithms', 'python', 'flask', 'data science', 'pandas', 'git']",0.04169210079999271
+resume10_Amit_Das.pdf,"Amit Das
+Email: sample@example.com
+Education
+B.Tech in Computer Science
+Experience
+UI Designer
+Skills
+Photoshop, Illustrator, Figma, UI Design
+Projects
+Mobile App Design, Landing Page Design
+",amit das email education b tech in computer science experience ui designer skills photoshop illustrator figma ui design projects mobile app design landing page design ,[],0.034981567159422564,[],"['numpy', 'scikit learn', 'machine learning', 'sql', 'data structures', 'algorithms', 'flask', 'python', 'data science', 'pandas', 'git']",0.024487097011595793
